@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تقني محمد مهدي كاظم | خدمات إلكترونية وصيانة</title>
+<meta name="claude:search" content="موقع خدمات بالعربية: إدارة وترويج حسابات التواصل، استرجاع الحسابات المعطلة، التقديم على الخدمات الإلكترونية، وصيانة وتنصيب الموبايلات وكاميرات المراقبة وأبراج الإنترنت والستلايت والطابعات. الخدمة في الحلة، محافظة بابل. كل خدمة لها زر طلب عبر واتساب.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Reem+Kufi:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#E9EEF2; --surface:#FFFFFF; --ink:#10222B; --muted:#4F636D;
+  --teal:#0E5A5A; --accent:#E0791F; --line:#C9D3DA;
+  --display:"Reem Kufi","Segoe UI",Tahoma,sans-serif;
+  --body:"IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E181D; --surface:#16252C; --ink:#E7EEF1; --muted:#9DB0B9;
+    --teal:#5CC2BC; --accent:#F2A154; --line:#29404A; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E181D; --surface:#16252C; --ink:#E7EEF1; --muted:#9DB0B9;
+  --teal:#5CC2BC; --accent:#F2A154; --line:#29404A; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:1.0625rem;line-height:1.85}
+.wrap{max-width:46rem;margin:0 auto;padding:0 1.25rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+.mark{font-family:var(--display);font-weight:700;font-size:1.15rem;text-decoration:none}
+nav a{margin-inline-start:1.1rem;text-decoration:none;color:var(--muted);font-weight:500}
+nav a:hover{color:var(--ink)}
+
+.hero{padding:3.5rem 0 4rem}
+.hero .hi{color:var(--muted);margin:0 0 .5rem}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(3.6rem,17vw,8rem);line-height:1.05;margin:0 0 1.25rem;color:var(--teal);letter-spacing:-.01em}
+.hero p.lead{font-size:1.25rem;max-width:34rem;margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:600;border:2px solid var(--ink)}
+.btn.main{background:var(--accent);border-color:var(--accent);color:#10222B}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+
+section{padding:3rem 0;border-top:1px solid var(--line)}
+h2{font-family:var(--display);font-size:2rem;margin:0 0 1.5rem}
+
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 0;font-size:1.3rem;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary .yr{color:var(--muted);font-weight:400;font-size:1rem}
+summary::after{content:"+";font-family:var(--display);font-size:1.6rem;color:var(--accent);margin-inline-start:auto;order:3;transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details .body{padding:0 0 1.25rem;color:var(--muted);max-width:38rem}
+.tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.75rem}
+.tag{background:var(--surface);border:1px solid var(--line);padding:.1rem .8rem;border-radius:999px;font-size:.9rem;color:var(--ink)}
+
+.about p{max-width:38rem;margin:0 0 1rem}
+.skills{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.25rem}
+.skills span{background:var(--surface);border:1px solid var(--line);padding:.3rem 1rem;border-radius:999px}
+
+.contact a.big{font-family:var(--display);font-size:clamp(1.4rem,6vw,2.2rem);color:var(--teal);overflow-wrap:anywhere}
+.links{display:flex;gap:1.25rem;flex-wrap:wrap;margin-top:1.25rem}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.hero h1{font-size:clamp(2.6rem,11vw,5rem)}
+.grp{margin:0 0 .5rem;color:var(--muted);font-size:1rem;font-weight:500}
+section h2+.grp{margin-top:-.75rem}
+.go{display:inline-block;margin-top:.9rem;padding:.5rem 1.2rem;border-radius:999px;background:var(--accent);color:#10222B;font-weight:600;text-decoration:none}
+.steps{margin:0;padding:0;list-style:none;display:grid;gap:1rem}
+.steps li{padding-inline-start:1rem;border-inline-start:3px solid var(--accent)}
+.steps b{display:block}
+.info{margin:0 0 1.75rem;display:grid;gap:.6rem}
+.info div{display:flex;gap:.75rem}
+.info dt{font-weight:600;min-width:5.5rem}
+.info dd{margin:0;color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="mark" href="#top">تقني محمد مهدي</a>
+    <nav aria-label="التنقل"><a href="#services">الخدمات</a><a href="#how">كيف نشتغل</a><a href="#reviews">آراء الزبائن</a><a href="#contact">تواصل</a></nav>
+  </header>
+  <main id="top">
+    <div class="hero">
+      <p class="hi">تقني محمد مهدي كاظم، خبرة 15 سنة في مجال الاتصالات</p>
+      <h1>كل شي يخص أجهزتك وحساباتك</h1>
+      <p class="lead">من استرجاع حساب معطّل إلى تنصيب كاميرات مراقبة. اختر الخدمة وابعث طلبك على واتساب، ونرد عليك بالسعر والموعد.</p>
+      <div class="btns"><a class="btn main" href="#services">شوف الخدمات</a><a class="btn wa" href="#contact">اطلب الآن</a></div>
+    </div>
+
+    <section id="services">
+      <h2>الحسابات والخدمات الإلكترونية</h2>
+      <details><summary><span>إدارة حسابات التواصل</span></summary><div class="body">إنشاء الحسابات وتجهيزها ونشر المحتوى بانتظام، مع متابعة الرسائل والتعليقات.<br><a class="go" data-s="إدارة حسابات التواصل" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>شحن الحسابات والتطبيقات</span></summary><div class="body">شحن رصيد الحسابات والتطبيقات بطرق دفع متوفرة محلياً.<br><a class="go" data-s="شحن الحسابات والتطبيقات" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>ترويج الحسابات</span></summary><div class="body">حملات إعلانية مدروسة تزيد المتابعين والتفاعل، مع تقرير بالنتائج.<br><a class="go" data-s="ترويج الحسابات" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>استرجاع الحسابات المعطّلة</span></summary><div class="body">تقديم طلب الاستئناف وإعادة فتح الحساب بعد التعطيل عبر القنوات الرسمية للمنصة. النتيجة تعتمد على سبب التعطيل وقرار المنصة.<br><a class="go" data-s="استرجاع حساب معطّل" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>التقديم على الخدمات الإلكترونية</span></summary><div class="body">نقدّم عنك على المنصات والخدمات الإلكترونية ونتابع الطلب لين يكتمل.<br><a class="go" data-s="التقديم على خدمة إلكترونية" href="#contact">اطلب الخدمة</a></div></details>
+    </section>
+
+    <section>
+      <h2>الصيانة والتنصيب</h2>
+      <details><summary><span>صيانة الموبايلات</span></summary><div class="body">تشخيص الأعطال، تبديل الشاشة والبطارية، حل مشاكل النظام والبرامج.<br><a class="go" data-s="صيانة موبايل" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>كاميرات المراقبة: تنصيب وصيانة</span></summary><div class="body">دراسة الموقع، تنصيب الكاميرات والتسجيل، وربطها بالموبايل للمتابعة عن بعد.<br><a class="go" data-s="كاميرات المراقبة" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>صيانة أبراج الإنترنت</span></summary><div class="body">فحص الأبراج والأجهزة، تحسين الإشارة، وإصلاح الانقطاعات.<br><a class="go" data-s="صيانة أبراج الإنترنت" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>الستلايت: تنصيب وصيانة</span></summary><div class="body">تنصيب الصحن والرسيفر، ضبط القنوات، وإصلاح ضعف الإشارة.<br><a class="go" data-s="تنصيب وصيانة ستلايت" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>تنصيب وتفعيل القنوات الرياضية</span></summary><div class="body">تجهيز جهاز الاستقبال أو الشاشة وتفعيل باقات القنوات الرياضية، مع التأكد من وضوح الصورة والصوت.<br><a class="go" data-s="تنصيب وتفعيل قنوات رياضية" href="#contact">اطلب الخدمة</a></div></details>
+      <details><summary><span>صيانة الطابعات</span></summary><div class="body">تنظيف وإصلاح الطابعات، تغيير الأحبار والقطع، وحل مشاكل الاتصال.<br><a class="go" data-s="صيانة طابعة" href="#contact">اطلب الخدمة</a></div></details>
+    </section>
+
+    <section id="about" class="about">
+      <h2>من أنا</h2>
+      <p>أني محمد مهدي كاظم، تقني اتصالات بخبرة 15 سنة بالصيانة والتنصيب. اشتغلت على أبراج الإنترنت والستلايت وكاميرات المراقبة والأجهزة، وأعرف أشخّص العطل بسرعة وأصلحه من أول مرة.</p>
+    </section>
+
+    <section id="how">
+      <h2>كيف نشتغل</h2>
+      <ol class="steps">
+        <li><b>تبعث طلبك</b>اضغط زر الخدمة وتوصلك رسالة جاهزة على واتساب.</li>
+        <li><b>نحدد السعر والموعد</b>السعر يختلف حسب الحالة، ونرد عليك بالسعر وكم تاخذ وقت.</li>
+        <li><b>ننفذ ونسلّم</b>تستلم الخدمة وتتأكد إنها شغالة قبل الدفع النهائي.</li>
+      </ol>
+    </section>
+
+    <section id="reviews" class="about">
+      <h2>آراء الزبائن</h2>
+      <p>جربت خدمتي؟ رأيك يهمني ويساعد غيرك يختار. اكتب تعليقك على صفحة الفيسبوك أو ابعثه على واتساب.</p>
+      <div class="btns"><a class="btn main" href="https://www.facebook.com/share/1FxxRcEm25/" target="_blank" rel="noopener">اكتب تعليقك بالفيسبوك</a><a class="btn wr" href="#contact">ابعث رأيك واتساب</a></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>تواصل وياي</h2>
+      <dl class="info">
+        <div><dt>المنطقة</dt><dd>محافظة بابل، الحلة مركز</dd></div>
+        <div><dt>أوقات الدوام</dt><dd>من 8 صباحاً إلى 12 منتصف الليل</dd></div>
+        <div><dt>الأسعار</dt><dd>حسب الحالة</dd></div>
+      </dl>
+      <a class="big" id="wa" href="https://wa.me/9647806009739">واتساب: 07806009739</a>
+      <div class="links"><a href="tel:+9647806009739">اتصال: 07806009739</a><a href="tel:+9647826273912">اتصال: 07826273912</a><a href="https://www.facebook.com/share/1FxxRcEm25/" target="_blank" rel="noopener">صفحتي على فيسبوك</a></div>
+    </section>
+  </main>
+  <footer>© 2026 تقني محمد مهدي كاظم. كل الحقوق محفوظة.</footer>
+</div>
+<script>
+var NUM="9647806009739";
+function link(t){return "https://wa.me/"+NUM+"?text="+encodeURIComponent(t)}
+document.querySelectorAll("a.go").forEach(function(a){
+  a.href=link("مرحباً، أريد خدمة: "+a.dataset.s);a.target="_blank";a.rel="noopener";
+});
+document.querySelectorAll("#wa,a.wa").forEach(function(a){a.href=link("مرحباً، أريد الاستفسار عن خدماتكم");a.target="_blank";a.rel="noopener"});
+document.querySelectorAll("a.wr").forEach(function(a){a.href=link("مرحباً، أريد أترك رأيي بخدمتك: ");a.target="_blank";a.rel="noopener"});
+</script>
+</body>
+</html>
